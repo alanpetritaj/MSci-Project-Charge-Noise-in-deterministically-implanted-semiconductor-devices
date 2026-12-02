@@ -1,6 +1,6 @@
 # Island 1 of TSET-As-1: Coulomb diamonds
 
-21/10/26 - Island1_functions.ipynb defines the model of island 1 of the arsenic three-way SET (TSET-As-1): units, parameters, the Island class (Beenakker's constant-interaction model with a ladder of energy levels) and the function blockade_map, which finds where the island is Coulomb blockaded. 
+21/10/26 - Island1_function.ipynb defines the model of island 1 of the arsenic three-way SET (TSET-As-1): units, parameters, the Island class (Beenakker's constant-interaction model with a ladder of energy levels) and the function blockade_map, which finds where the island is Coulomb blockaded. 
 Island1_outputs.ipynb loads those functions and uses them to plot the energy levels, the addition energies and the Coulomb diamonds at T = 0.
 
 27/10/26 - Now the code can output Coulomb diamonds for T>0 and calculate the main current passing through the device (with no stray dopants or oxide defects modelled yet).
@@ -13,4 +13,6 @@ Island1_outputs.ipynb loads those functions and uses them to plot the energy lev
 
 26/11/26 - How beta changes over distance and affects the noise spectra is studied. Two strongly correlated dopants' noise spectra are studied. The code also adds electrostatic potential screening from a in-plane electrode gate by modelling it as a 50nm radius oblate spheroidal conductor disc, reducing the noise by a factor of 1/3
 
-Keep both notebooks in the same folder and run Island1_outputs.ipynb. 
+03/12/26 - The code is extended to add electrostatic potential screening from the source and drain by modelling them as prolate spheroids, reducing the noise at 1Hz further. The code also includes surface mirror charge effects from a silicon-air interface and extends how much the noise is reduced if the dopants are placed further out in the device plane.
+
+Keep both notebooks in the same folder and run Island1_output.ipynb. 
