@@ -13,6 +13,6 @@ Island1_outputs.ipynb loads those functions and uses them to plot the energy lev
 
 26/11/26 - How beta changes over distance and affects the noise spectra is studied. Two strongly correlated dopants' noise spectra are studied. The code also adds electrostatic potential screening from a in-plane electrode gate by modelling it as a 50nm radius oblate spheroidal conductor disc, reducing the noise by a factor of 1/3
 
-03/12/26 - The code is extended to add electrostatic potential screening from the source and drain by modelling them as prolate spheroids, reducing the noise at 1Hz further. The code also includes surface mirror charge effects from a silicon-air interface and extends how much the noise is reduced if the dopants are placed further out in the device plane.
+03/12/26 - The code is extended to add electrostatic potential screening from the source and drain by modelling them as prolate spheroids, reducing the noise at 1Hz further. The code also includes stray dopants in the oxide plane to model oxide defects and includes surface mirror charge effects from a silicon-air interface and extends how much the noise is reduced if the dopants are placed further out in the device plane.
 
 Keep both notebooks in the same folder and run Island1_output.ipynb. 
