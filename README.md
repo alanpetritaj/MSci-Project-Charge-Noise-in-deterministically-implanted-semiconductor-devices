@@ -15,4 +15,6 @@ Island1_outputs.ipynb loads those functions and uses them to plot the energy lev
 
 03/12/26 - The code is extended to add electrostatic potential screening from the source and drain by modelling them as prolate spheroids, reducing the noise at 1Hz further. The code also includes stray dopants in the oxide plane to model oxide defects and includes surface mirror charge effects from a silicon-air interface and extends how much the noise is reduced if the dopants are placed further out in the device plane.
 
+07/12/26 - The code is updated to investigate the following things: the noise spectra for the 5 planar dopants and 5 oxide dopants with interactions on and off, how the noise spectra changes with the silicon overgrowth thickness, how increasing the number of dopants in the plane affects the noise one by one and how changing the range of chosen voltages that the dopants switch at affects the noise spectra.
+
 Keep both notebooks in the same folder and run Island1_output.ipynb. 
